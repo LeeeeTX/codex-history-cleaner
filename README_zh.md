@@ -17,6 +17,28 @@ v0.1.0 只适配 macOS 本地 Codex Desktop/CLI 的数据结构：
 
 ## 安装
 
+### M 系列 Mac 快速安装
+
+如果你用的是 M 芯片 Mac，可以选择快速安装，直接下载 GitHub Release 里的 `macos-arm64` 预编译二进制，不需要本地 build：
+
+```bash
+curl -L -o codex-history-cleaner-v0.1.0-macos-arm64.tar.gz \
+  https://github.com/LeeeeTX/codex-history-cleaner/releases/download/v0.1.0/codex-history-cleaner-v0.1.0-macos-arm64.tar.gz
+tar -xzf codex-history-cleaner-v0.1.0-macos-arm64.tar.gz
+./chc
+```
+
+如果想在任何目录都能使用 `chc` 和 `codex-history-cleaner`：
+
+```bash
+mkdir -p ~/.local/bin
+mv chc codex-history-cleaner ~/.local/bin/
+echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.zshrc
+source ~/.zshrc
+```
+
+### 从源码完整安装
+
 先安装 Rust：
 
 ```bash

@@ -17,6 +17,28 @@ It does not support cloud history, remote deletion, Windows, Linux, or older Cod
 
 ## Install
 
+### Quick install for M-series Macs
+
+On M-series Macs, you can choose the quick install and use the prebuilt `macos-arm64` binary from the GitHub release page without building locally:
+
+```bash
+curl -L -o codex-history-cleaner-v0.1.0-macos-arm64.tar.gz \
+  https://github.com/LeeeeTX/codex-history-cleaner/releases/download/v0.1.0/codex-history-cleaner-v0.1.0-macos-arm64.tar.gz
+tar -xzf codex-history-cleaner-v0.1.0-macos-arm64.tar.gz
+./chc
+```
+
+To make both commands available from any directory:
+
+```bash
+mkdir -p ~/.local/bin
+mv chc codex-history-cleaner ~/.local/bin/
+echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.zshrc
+source ~/.zshrc
+```
+
+### Build from source
+
 Prerequisite: install the Rust toolchain first.
 
 ```bash
