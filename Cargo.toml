@@ -1,0 +1,29 @@
+[package]
+name = "codex-history-cleaner"
+version = "0.1.0"
+edition = "2021"
+description = "A local macOS TUI for listing and safely deleting Codex history sessions."
+license = "MIT"
+repository = "https://github.com/LeeeeTX/codex-history-cleaner"
+
+[[bin]]
+name = "codex-history-cleaner"
+path = "src/main.rs"
+
+[[bin]]
+name = "chc"
+path = "src/bin/chc.rs"
+
+[dependencies]
+anyhow = "1.0"
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4.5", features = ["derive"] }
+crossterm = "0.28"
+dirs = "5.0"
+ratatui = "0.29"
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[dev-dependencies]
+tempfile = "3.13"
