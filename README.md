@@ -25,6 +25,7 @@ On M-series Macs, you can choose the quick install and use the prebuilt `macos-a
 curl -L -o codex-history-cleaner-v0.1.0-macos-arm64.tar.gz \
   https://github.com/LeeeeTX/codex-history-cleaner/releases/download/v0.1.0/codex-history-cleaner-v0.1.0-macos-arm64.tar.gz
 tar -xzf codex-history-cleaner-v0.1.0-macos-arm64.tar.gz
+cd codex-history-cleaner-v0.1.0-macos-arm64/
 ./chc
 ```
 
